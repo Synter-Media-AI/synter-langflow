@@ -5,6 +5,12 @@ Langflow extension bundle connecting Langflow visual flows to **Synter's hosted 
 ## Install
 
 ```bash
+pip install lfx-synter
+```
+
+Or install from source:
+
+```bash
 pip install git+https://github.com/Synter-Media-AI/synter-langflow.git
 ```
 
