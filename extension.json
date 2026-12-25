@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schemas.langflow.org/extension/v1.json",
+  "id": "lfx-synter",
+  "version": "1.0.0",
+  "name": "Synter",
+  "description": "Synter paid media and marketing analytics components for Langflow across 30+ ad platforms, GA4, Search Console, PostHog, Mixpanel, and CRMs.",
+  "lfx": {
+    "compat": [
+      "1"
+    ]
+  },
+  "bundles": [
+    {
+      "name": "synter",
+      "path": "components/synter",
+      "display_name": "Synter",
+      "icon": "Megaphone"
+    }
+  ]
+}

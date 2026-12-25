@@ -1,0 +1,37 @@
+[project]
+name = "lfx-synter"
+version = "1.0.0"
+description = "Synter paid media and marketing analytics components for Langflow across 30+ ad platforms, GA4, Search Console, PostHog, Mixpanel, and CRMs."
+readme = "README.md"
+requires-python = ">=3.10,<3.15"
+license = { text = "MIT" }
+authors = [
+    { name = "Synter", email = "joel@synterai.com" },
+]
+keywords = ["langflow", "lfx", "extension", "synter", "advertising", "paid-media", "google-ads", "meta-ads", "linkedin-ads", "mcp"]
+dependencies = [
+    "lfx>=1.13.0,<2.0.0",
+    "httpx>=0.24.0,<1.0.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.urls]
+Homepage = "https://synterai.com"
+Documentation = "https://synterai.com/docs/mcp"
+Repository = "https://github.com/Synter-Media-AI/synter-langflow"
+
+[project.entry-points."langflow.extensions"]
+lfx-synter = "lfx_synter"
+
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/lfx_synter"]
+include = ["src/lfx_synter/extension.json", "src/lfx_synter/components/**/*.py"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
