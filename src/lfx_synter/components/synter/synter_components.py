@@ -9,7 +9,7 @@ from lfx.custom.custom_component.component import Component
 from lfx.io import BoolInput, DropdownInput, IntInput, MessageTextInput, Output, SecretStrInput
 from lfx.schema.data import Data
 
-from .synter_client import call_synter_tool
+from lfx_synter.client import call_synter_tool
 
 PERFORMANCE_TOOL_BY_PLATFORM = {
     "Google Ads": "pull_google_ads_performance",

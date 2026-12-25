@@ -1,7 +1,7 @@
 import httpx
 import pytest
 
-from lfx_synter.components.synter.synter_client import (
+from lfx_synter.client import (
     MCP_BASE_URL,
     MCP_READONLY_URL,
     SynterMCPError,
